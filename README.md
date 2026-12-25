@@ -18,4 +18,4 @@ Rotate at 150 knots. The cloud deck starts around 6,000 ft.
 
 ## CI
 
-Every push runs `scripts/smoke.mjs` on a GitHub runner: it serves `site/`, flies a scripted takeoff under SwiftShader, teleports into the cloud deck and back out, and saves five stills as the `stills` artifact. If the takeoff fails, rain never develops, or the console logs an error, the deploy is blocked. Otherwise `site/` goes to GitHub Pages.
+Every push runs `scripts/smoke.mjs` on a GitHub runner: it serves `site/`, flies a scripted takeoff under SwiftShader, teleports into the cloud deck and back out, holds a full-stick pull to test the G limiter, and saves five stills as the `stills` artifact. If the takeoff fails, the jet breaks up in the pull, rain never develops, or the console logs an error, the deploy is blocked. Otherwise `site/` goes to GitHub Pages.
